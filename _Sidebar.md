@@ -1,4 +1,4 @@
 # Repositories
 * [QuantMark](https://github.com/quantum-ohtu/QuantMark)
-* [LibMark](https://github.com/quantum-ohtu/LibMark)
-* [WebMark](https://github.com/quantum-ohtu/WebMark)
+* [LibMark2](https://github.com/quantum-ohtu/LibMark2)
+* [WebMark2](https://github.com/quantum-ohtu/WebMark2)
