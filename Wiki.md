@@ -1,14 +1,25 @@
 # Welcome to the QuantMark wiki!
 
-### Documentation
+## Documentation
 ### Backlogs
 * [Product backlog](https://github.com/orgs/quantum-ohtu/projects/1)
-* [Sprint backlogs](https://docs.google.com/spreadsheets/d/1kxjGoq7w3s5fIhRg-4XGbBf7a9uDJfMqRs5C1u7mphM/edit?usp=sharing)
-* [Work hour tracking](https://docs.google.com/spreadsheets/d/1kxjGoq7w3s5fIhRg-4XGbBf7a9uDJfMqRs5C1u7mphM/edit?usp=sharing)
+* [Sprint backlogs + work hour tracking](https://docs.google.com/spreadsheets/d/1kxjGoq7w3s5fIhRg-4XGbBf7a9uDJfMqRs5C1u7mphM/edit?usp=sharing)
+
+### Structure
+* [QuantMark](https://github.com/orgs/quantum-ohtu/QuantMark)
+  * The mother repository which contains mostly documentation about the project and links to other repositories.
+* The main repository [WebMark2](https://github.com/orgs/quantum-ohtu/WebMark2)
+  * This repository replaced the older repository [WebMark](https://github.com/orgs/quantum-ohtu/WebMark). The purpose of creating a new repository was to leave out those functionalities etc. that were no longer used. Other big reason was that the new repository is built with Django REST framework.
+* [LibMark2](https://github.com/orgs/quantum-ohtu/LibMark2)
+  * The repository that handles sending results from a client to the web ([WebMark2](https://github.com/orgs/quantum-ohtu/WebMark2))
 * [Architecture](https://github.com/quantum-ohtu/QuantMark/blob/main/documentation/architecture.md)
+
+### Practices
 * [DoD practices](https://github.com/quantum-ohtu/QuantMark/blob/main/documentation/DoD_practices.md)
 * [Branching practices](https://github.com/quantum-ohtu/QuantMark/blob/main/documentation/branching_practices.md)
-* [Testing](https://github.com/quantum-ohtu/QuantMark/blob/main/documentation/testing_document.md)
-* [Staging](https://github.com/quantum-ohtu/QuantMark/blob/main/documentation/CI_and_staging.md)
 
-More coming soon
+### Testing
+* [Testing](https://github.com/quantum-ohtu/QuantMark/blob/main/documentation/testing_document.md)
+
+### CI & staging
+* [Staging](https://github.com/quantum-ohtu/QuantMark/blob/main/documentation/CI_and_staging.md)
