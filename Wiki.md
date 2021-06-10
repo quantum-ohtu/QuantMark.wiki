@@ -8,8 +8,8 @@
 ### Structure
 * [QuantMark](https://github.com/orgs/quantum-ohtu/QuantMark)
   * The mother repository which contains mostly documentation about the project and links to other repositories.
-* The main repository [WebMark2](https://github.com/orgs/quantum-ohtu/WebMark2)
-  * This repository replaced the older repository [WebMark](https://github.com/orgs/quantum-ohtu/WebMark). The purpose of creating a new repository was to leave out those functionalities etc. that were no longer used. Other big reason was that the new repository is built with Django REST framework.
+* [WebMark2](https://github.com/orgs/quantum-ohtu/WebMark2)
+  * The main repository. This repository replaced the older repository [WebMark](https://github.com/orgs/quantum-ohtu/WebMark). The purpose of creating a new repository was to leave out those functionalities etc. that were no longer used. Other big reason was that the new repository is built with Django REST framework.
 * [LibMark2](https://github.com/orgs/quantum-ohtu/LibMark2)
   * The repository that handles sending results from a client to the web ([WebMark2](https://github.com/orgs/quantum-ohtu/WebMark2))
 * [Architecture](https://github.com/quantum-ohtu/QuantMark/blob/main/documentation/architecture.md)
