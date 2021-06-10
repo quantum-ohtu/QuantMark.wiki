@@ -23,3 +23,8 @@
 
 ### CI & staging
 * [Staging](https://github.com/quantum-ohtu/QuantMark/blob/main/documentation/CI_and_staging.md)
+
+### The previous group
+* [Organization](https://github.com/ohtu2021-kvantti)
+* [Staging](https://ohtup-staging.cs.helsinki.fi/quantmark/)
+* [Wiki](https://github.com/ohtu2021-kvantti/QuantMark/wiki)
