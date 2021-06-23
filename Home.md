@@ -22,7 +22,7 @@
 * [Testing](https://github.com/quantum-ohtu/QuantMark/blob/main/documentation/testing_document.md)
 
 ### CI & staging
-* [Staging](https://github.com/quantum-ohtu/QuantMark/blob/main/documentation/CI_and_staging.md)
+* [CI & staging](https://github.com/quantum-ohtu/QuantMark/blob/main/documentation/CI_and_staging.md)
 
 ### The previous group
 * [Organization](https://github.com/ohtu2021-kvantti)
