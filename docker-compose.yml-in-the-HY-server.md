@@ -1,4 +1,4 @@
-Copy of the docker-compose.yml on the HY server.
+Copy of the docker-compose.yml on the HY server (passwords and secrets are hidden, replace those with your own!)
 
 ```yml
 
