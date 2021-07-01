@@ -1,0 +1,53 @@
+This document should give you an idea of the structure of the repo: What files are more important and what are boilerplate.
+
+## LibMark2
+
+LibMark is the client side package used to talk to the WebMark server. LibMark will hopefully be included in Tequila at some point, so all users would have easy access to it. Currently the code is in result_sender.py.
+
+The purpose of the software is to collect information on experiments run on different quantum computers. Both the results and setups are of interest, so both need to be collected. The data structures used by Tequila and SciPy, for example, are complex and probably depend on the version of the package. Therefor the information needs to be dissected at the client side where the libraries are available. This makes Libmark2 quite lengthy and complex looking.
+
+There are three calls to make:
+
+1. Create a new instance and initialize it with data known at this point
+2. Add a new set of data to the structure by calling add_run inside a loop
+3. Push the structure to the server by calling push
+
+## WebMark2
+
+Most of the files were created by Django Rest Framework. Only the files containing significant changes are described here.
+
+### settings.py
+
+Plenty of interesting settings pertaining to deployment.
+
+### urls.py
+
+The URL dispatcher. Very simple, but important file.
+
+### serializers.py
+
+This file is not used for the time being.
+
+### helpers.py
+
+Initialization functions for the data structures.
+
+### views.py
+
+Standard Django view functions. Currently:
+
+1. Home view lists the entries in the database
+2. Detail view shows a single entry
+3. result_list is the api endpoint which accepts posts
+
+### models.py
+
+Contains the data structures stored in the database. A single entry consists of one QResult object, which has a one-to-many relationship to QRuns. QRuns is an abstract class, which is inherited to subclasses per VQE optimizer. The optimizers have very different data.
+
+### templates/
+
+Django HTML templates. restframework/base.html is the common ancestor for all HTML views.
+
+### tests/
+
+Simple tests for regression testing. Testing Django routines would require mocking major parts of Django and/or the database.
