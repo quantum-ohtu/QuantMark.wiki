@@ -6,7 +6,7 @@ LibMark is the client side package used to talk to the WebMark server. LibMark w
 
 The purpose of the software is to collect information on experiments run on different quantum computers. Both the results and setups are of interest, so both need to be collected. The data structures used by Tequila and SciPy, for example, are complex and probably depend on the version of the package. Therefore the information needs to be dissected at the client side where the libraries are available. This makes LibMark2 quite lengthy and complex looking.
 
-There are three calls to make:
+There are three calls the client needs to make:
 
 1. Create a new instance and initialize it with data known at this point
 2. Add a new set of data to the structure by calling add_run inside a loop
