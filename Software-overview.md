@@ -9,7 +9,7 @@ The purpose of the software is to collect information on experiments run on diff
 There are three calls the client needs to make:
 
 1. Create a new instance and initialize it with data known at this point
-2. Add a new set of data to the structure by calling add_run inside a loop
+2. Add a new sets of data to the structure by calling add_run inside a loop
 3. Push the structure to the server by calling push
 
 ## WebMark2
