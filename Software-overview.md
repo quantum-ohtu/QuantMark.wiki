@@ -40,9 +40,11 @@ Standard Django view functions. Currently:
 2. Detail view shows a single entry
 3. result_list is the api endpoint which accepts posts
 
-### models.py
+### models/
 
-Contains the data structures stored in the database. A single entry consists of one QResult object, which has a one-to-many relationship to QRuns. QRuns is an abstract class, which is inherited to subclasses per VQE optimizer. The optimizers have very different data.
+Contains the data structures stored in the database. A single entry consists of one Result object, which has a one-to-many relationship to Runs. Runs is an abstract class, which is inherited to subclasses per VQE optimizer. The optimizers have very different data.
+
+Django requires that the models have to be imported to the init file.
 
 ### templates/
 
