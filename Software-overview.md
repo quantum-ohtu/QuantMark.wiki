@@ -42,7 +42,7 @@ Standard Django view functions. Currently:
 
 ### models/
 
-Contains the data structures stored in the database. A single entry consists of one Result object, which has a one-to-many relationship to Runs. Runs is an abstract class, which is inherited to subclasses per VQE optimizer. The optimizers have very different data.
+Contains the data structures stored in the database. A single experiment consists of one Result object, which has a one-to-many relationship to Runs. Runs is an abstract class, which is inherited to subclasses per VQE optimizer. The optimizers have very different data.
 
 Django requires that the models have to be imported to the init file.
 
