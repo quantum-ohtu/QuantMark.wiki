@@ -30,7 +30,7 @@ This file is not used for the time being.
 
 ### initializers.py
 
-Initialization functions for the data structures.
+Initialization functions for the data structures. They can't be class functions because they reference each other causing circular referrals.
 
 ### views.py
 
