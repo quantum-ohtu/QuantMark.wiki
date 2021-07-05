@@ -28,7 +28,7 @@ The URL dispatcher. Very simple, but important file.
 
 This file is not used for the time being.
 
-### helpers.py
+### initializers.py
 
 Initialization functions for the data structures.
 
