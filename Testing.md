@@ -1,5 +1,3 @@
-# Testing
-
 Test are conducted with Pytest and Pytest-Django. 
 
 ### Unit tests:
