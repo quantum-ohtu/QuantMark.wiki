@@ -20,7 +20,7 @@
 * [Branching practices](https://github.com/quantum-ohtu/QuantMark/wiki/Branching-practices)
 
 ### Testing
-* [Testing](https://github.com/quantum-ohtu/QuantMark/blob/main/documentation/QuantMark_documentation/testing_document.md)
+* [Testing](https://github.com/quantum-ohtu/QuantMark/wiki/Testing)
 
 ### CI & staging
 * [CI & staging](https://github.com/quantum-ohtu/QuantMark/blob/main/documentation/QuantMark_documentation/CI_and_staging.md)
