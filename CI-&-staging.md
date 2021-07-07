@@ -1,4 +1,3 @@
-# CI & staging
 
 ## How the pipeline works
 
