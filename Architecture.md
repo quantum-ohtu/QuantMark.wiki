@@ -1,5 +1,3 @@
-# Architecture
-
 ## Glossary
 
 There are a lot of potentially unfamiliar terminology used in this document so it might be helpful to briefly explain some of them.
