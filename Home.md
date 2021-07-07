@@ -17,7 +17,7 @@
 
 ### Practices
 * [DoD practices](https://github.com/quantum-ohtu/QuantMark/wiki/DoD)
-* [Branching practices](https://github.com/quantum-ohtu/QuantMark/blob/main/documentation/QuantMark_documentation/branching_practices.md)
+* [Branching practices](https://github.com/quantum-ohtu/QuantMark/wiki/Branching-practices)
 
 ### Testing
 * [Testing](https://github.com/quantum-ohtu/QuantMark/blob/main/documentation/QuantMark_documentation/testing_document.md)
