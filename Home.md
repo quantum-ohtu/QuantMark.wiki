@@ -24,7 +24,7 @@
 * [[Testing]]
 
 ### CI & staging
-* [[CI & staging]]
+* [[CI-&-staging]]
 
 ### The previous group
 * [Organization](https://github.com/ohtu2021-kvantti)
