@@ -8,9 +8,9 @@ The class [Run](https://github.com/quantum-ohtu/WebMark2/blob/main/qleader/model
 
 ## RunScipy
 
-This class is also __abstract__. It initializes fields for results that use a scipy optimizer. More about which exact fields are the same for the scipy optimizers can be found at [run_scipy.py](https://github.com/quantum-ohtu/WebMark2/blob/develop/qleader/models/run_scipy.py) where the RunScipy is defined.
+This class is also __abstract__. It initializes fields for results that use a scipy optimizer. More about which exact fields are the same for the scipy optimizers can be found from [[Architecture]] or more specific information from [run_scipy.py](https://github.com/quantum-ohtu/WebMark2/blob/develop/qleader/models/run_scipy.py) where the RunScipy is defined.
 
-The following classes inherit RunScipy (which inherits Run) and those can be found from the same file.
+The following classes inherit RunScipy (which inherits Run).
 
 * RunScipyNelderMead
   * The Run that uses _Nelder-Mead_ optimizer that is scipy based.
@@ -24,7 +24,17 @@ The following classes inherit RunScipy (which inherits Run) and those can be fou
 * RunScipyCOBYLA
   * The Run that uses _COBYLA_ optimizer that is scipy based.
 
-More information can be found from [Tequila's repository](https://github.com/aspuru-guzik-group/tequila). Moreover, the implementations are based on tequila's actions. See the [optimizer_scipy.py](https://github.com/aspuru-guzik-group/tequila/blob/master/src/tequila/optimizers/optimizer_scipy.py)
+## RunGradient
+
+RunGradient is also __abstract__. It initializes fields for results that use so called gradient based optimizer. More about which exact fields are the same for the gradient based optimizers can be found from [[Architecture]] or more specific information from [run_gradient.py](https://github.com/quantum-ohtu/WebMark2/blob/develop/qleader/models/run_gradient.py) where the RunGradient is defined.
+
+The following classes inherit RunGradient (which inherits Run).
+
+* RunGradientNesterov
+  * The Run that uses _Nesterov_ optimizer that is gradient based.
+
+
+More information can be found from [Tequila's repository](https://github.com/aspuru-guzik-group/tequila). Moreover, the implementations are based on tequila's actions. See the [optimizers](https://github.com/aspuru-guzik-group/tequila/blob/master/src/tequila/optimizers) if interested!
 
 
 
