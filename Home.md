@@ -12,19 +12,19 @@
   * The main repository. This repository replaced the older repository [WebMark](https://github.com/quantum-ohtu/WebMark). The purpose of creating a new repository was to leave out those functionalities etc. that were no longer used. Other big reason was that the new repository is built with Django REST framework.
 * [LibMark2](https://github.com/quantum-ohtu/LibMark2)
   * The repository that handles sending results from a client to the web ([WebMark2](https://github.com/quantum-ohtu/WebMark2))
-* [Architecture](https://github.com/quantum-ohtu/QuantMark/wiki/Architecture)
+* [[Architecture]]
 * [[Software Overview]]
 * [[Optimizers]]
 
 ### Practices
-* [DoD practices](https://github.com/quantum-ohtu/QuantMark/wiki/DoD)
-* [Branching practices](https://github.com/quantum-ohtu/QuantMark/wiki/Branching-practices)
+* [[DoD practices]]
+* [[Branching practices]]
 
 ### Testing
-* [Testing](https://github.com/quantum-ohtu/QuantMark/wiki/Testing)
+* [[Testing]]
 
 ### CI & staging
-* [CI & staging](https://github.com/quantum-ohtu/QuantMark/wiki/CI-&-staging)
+* [[CI & staging]]
 
 ### The previous group
 * [Organization](https://github.com/ohtu2021-kvantti)
