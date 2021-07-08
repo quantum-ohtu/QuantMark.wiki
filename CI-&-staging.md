@@ -31,9 +31,27 @@ If the data structure changes in the program, but the database itself is left un
 
 The simplest way to delete the database on the staging server ("ohtup-staging") is to stop and remove the docker container. One way to do this is by navigating to the project folder (that has the docker-compose.yml -file) and giving the command
 
-´´´
-docker-compose stop
-´´´
+```
+docker-compose down
+```
+
+After this check the ID of the docker container('s) that holds your database:
+
+```
+docker-container ls -a
+```
+
+And remove the container with the rm command (in this example the ID is 40d93a37 -- usually giving a few first characters is enough):
+
+```
+docker container rm 40d
+```
+
+After this you can start your project again with the command
+
+```
+docker-compose up --build
+```
 
 ## Useful and needed docker commands
 
