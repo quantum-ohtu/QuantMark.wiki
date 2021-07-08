@@ -17,7 +17,7 @@
 * [[Optimizers]]
 
 ### Practices
-* [[DoD practices]]
+* [[DoD]]
 * [[Branching practices]]
 
 ### Testing
