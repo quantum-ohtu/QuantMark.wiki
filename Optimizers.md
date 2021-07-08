@@ -1,6 +1,6 @@
 # Optimizer's effect
 
-Different optimizers do produce different kind of results which can't be handled similarly and saved to the same database. This is why there exists inheritance.
+Different optimizers do produce different kind of results which can't be handled similarly and saved to the same database. This is why there exists inheritance. See the [[Architecture]] to view the structure.
 
 ## Run
 
