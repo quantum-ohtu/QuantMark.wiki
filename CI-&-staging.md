@@ -25,6 +25,16 @@ location /qleader/ {
 
 ```
 
+## If the models change and the staging server returns an error message
+
+If the data structure changes in the program, but the database itself is left unchanged, the mismatch will result in an error, and the service will not be able to work. At the moment of writing this, our solution for this has been to delete the old database and build a new one (if the program is in production, there would need to be a way to migrate the data from the old db to the new one -- we don't know how to do this yet).
+
+The simplest way to delete the database on the staging server ("ohtup-staging") is to stop and remove the docker container. One way to do this is by navigating to the project folder (that has the docker-compose.yml -file) and giving the command
+
+´´´
+docker-compose stop
+´´´
+
 ## Useful and needed docker commands
 
 If there is changes that require more than Watchtower's restarting actions, do the following in the given order:
@@ -35,7 +45,9 @@ If there is changes that require more than Watchtower's restarting actions, do t
 
 2. Listing running containers (perhaps want to see what's the names of the containers):
 
-       docker container ls -a
+       docker container ls
+
+For seeing all the containers, even the stopped ones, add the flag -a.
       
 3. Removing container (removing your project's old containers might be needed when creating new ones):
 
