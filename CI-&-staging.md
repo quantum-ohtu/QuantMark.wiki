@@ -2,9 +2,12 @@
 ## How the pipeline works
 
 1. Developers make changes to the main branch on Github.
-2. Github Actions [workflow](https://github.com/quantum-ohtu/WebMark2/blob/main/.github/workflows/docker-publish.yml) starts which builds and uploads Docker images to [Docker Hub](https://hub.docker.com/).
-3. [Watchtower](https://github.com/containrrr/watchtower) container running on staging server listens for new Docker images. It will pull the uploaded images when it detects changes and restarts containers.
-4. The changes are now visible on the staging server (see that some changes like changes to the database might need more than just restarting. In other words, manual actions on the server. See _Useful and needed docker commands_)
+2. The change in the main-branch triggers [a GitHub Action](https://github.com/quantum-ohtu/WebMark2/blob/main/.github/workflows/docker-publish.yml), which results in a Docker image being built and getting pushed to [a DockerHub repository](https://hub.docker.com/r/blakaut/qleader).
+
+(On the current staging server:)
+
+3. A [Watchtower](https://github.com/containrrr/watchtower) container running on the staging server keeps track of new Docker images on DockerHub. It will pull the uploaded images when it detects changes and restarts containers, resulting in the updated images being run with minimal delay. The updating should thus work [automagically](https://en.wiktionary.org/wiki/automagically).
+4. The changes are now visible on the staging server (see that some changes like changes to the database might need more than just restarting. In other words, manual actions on the server. See _Useful and needed docker commands_.)
 
 ## Setting up the pipeline
 
@@ -13,7 +16,7 @@
     - DOCKERHUB_USERNAME is your Docker Hub username
     - DOCKERHUB_TOKEN is the access token you created
 3. Ask instructors for permissions to access the staging server. 
-4. Login to the staging server according to the instructions you should have been provided with. This includes running a login script.
+4. Login to the staging server according to the instructions you should have been provided with by the instructors. At the moment of writing, this includes running a login script in the root folder.
 5. Create a file `docker-compose.yml` to `/qleader`. Here is an example [docker-compose.yml](https://github.com/quantum-ohtu/QuantMark/wiki/docker-compose.yml-in-the-HY-server) based on the current file in the staging.
 6. Create a file `qleader.subfolder.conf` to `/nginx/config/nginx/proxy-confs` with the following contents:
 ```nginx
@@ -57,7 +60,7 @@ docker-compose up --build
 
 If there is changes that require more than Watchtower's restarting actions, do the following in the given order:
 
-1. Stopping the project:
+1. Stopping the project (in the project folder with the _docker-compose.yml_ -file):
 
        docker-compose down
 
@@ -69,21 +72,19 @@ For seeing all the containers, even the stopped ones, add the flag -a.
       
 3. Removing container (removing your project's old containers might be needed when creating new ones):
 
-       docker container rm qleader-db # Here is an example so replace the container name "qleader-db" with correct one!
+       docker container rm qleader-db  # Here is an example so replace the container name "qleader-db" with correct one!
       
-    * See that there is more options like _stop_ and _kill_ if those work better for the situation than the _rm_.
-
+    * See that the container is stopped before trying to remove it. For this there are more options like _stop_ and _kill_ (or docker-compose down, if you are in the project folder) depending on the situation.
 
 4. Building project (in the beginning or if there are some bigger changes, for example, changes in the database)
     
-       docker-compose up --build up -d
+       docker-compose up --build -d
  
 5. Restarting (might be needed if some changes has been made)
 
        docker-compose restart
       
     * See that restarting is useful in the project folder _/qleader_ and in the _/nginx_
- 
 
 ## Known issues
 
