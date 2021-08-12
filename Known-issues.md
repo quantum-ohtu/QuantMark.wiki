@@ -1,5 +1,5 @@
 ## Bugs
-
+- JavaScript warnings in the detail.html (works but the format won't)
 
 ## Improvements
 - Validation
