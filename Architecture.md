@@ -23,6 +23,8 @@ Here is the uml of the WebMark2:
 
 ![WebMark2_uml](https://github.com/quantum-ohtu/QuantMark/blob/main/images/WebMark2_uml.png)
 
+(The instructions on how the image above was generated can be found [here](https://github.com/quantum-ohtu/QuantMark/blob/main/diagrams_scripts/WebMark2_uml.txt))
+
 ## Database
 
 The database uses PostgreSQL and the schema is shown in the following diagram. User table has been automatically created by Django and most of the fields are not used. The relevant fields are username and password.
@@ -30,3 +32,5 @@ The database uses PostgreSQL and the schema is shown in the following diagram. U
 Here is the WebMark2's database diagram.
 
 ![WebMark's dbdiagram](https://github.com/quantum-ohtu/QuantMark/blob/main/images/dbdiagram.png)
+
+(The instructions on how the image above was generated can be found [here](https://github.com/quantum-ohtu/QuantMark/blob/main/diagrams_scripts/dbdiagram.txt))
