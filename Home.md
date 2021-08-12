@@ -30,3 +30,5 @@
 * [Organization](https://github.com/ohtu2021-kvantti)
 * [Staging](https://ohtup-staging.cs.helsinki.fi/quantmark/)
 * [Wiki](https://github.com/ohtu2021-kvantti/QuantMark/wiki)
+
+### [[Known issues]]
