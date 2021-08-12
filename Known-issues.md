@@ -6,5 +6,6 @@
   - URL links
 - Refactoring
   - Tests
+  - Views.py
 
 
