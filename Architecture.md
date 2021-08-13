@@ -4,6 +4,8 @@ There are a lot of potentially unfamiliar terminology used in this document so i
 
 **Django**: [Django](https://www.djangoproject.com/) is a Python web application framework that uses traditional [server-side scripting](https://en.wikipedia.org/wiki/Server-side_scripting). The framework follows [Model-view-controller (MVC)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) design pattern.
 
+**Django REST Framework**: [Django REST Framework](https://www.django-rest-framework.org/) is an Django extension with some additional functionality.
+
 **Docker**: [Docker](https://www.docker.com/) is a tool for bundling applications into *images* that contains all the libraries and resources that the application needs including a preferred Linux distribution. [Dockerfile](https://docs.docker.com/engine/reference/builder/) contains the instructions on how to create an image. These images can be used to created instances called [containers](https://www.docker.com/resources/what-container) that can be started, stopped and removed.
 
 **Docker Compose**: [Docker Compose](https://docs.docker.com/compose/) is a tool for making the management of multiple Docker containers easier. The configuration is stored in a [docker-compose.yml](../docker-compose.yml) file.
@@ -14,6 +16,8 @@ There are a lot of potentially unfamiliar terminology used in this document so i
 The full environment is set up using Docker Compose and consists of two Docker containers:
 * **web** contains Django web server (nicknamed WebMark2)
 * **db** contains PostgreSQL database
+
+On [the staging server](https://ohtup-staging.cs.helsinki.fi/) there is also a third container running Lighttpd to serve static files.
 
 ## Web server
 
