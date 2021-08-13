@@ -17,7 +17,7 @@ Possible improvements to the API endpoints will be added later when views.py is 
   - Tests
   - Views.py
 
-In the UI the lists are not paged. The number of entries may grow quickly as it is easy to push every experiment automatically. The lists should be paged and some filtering should be available. (Petri)
+In the Browsable UI the lists are not paged. The number of entries may grow quickly as it is easy to push every experiment automatically. The lists should be paged and some filtering should be available. (Petri)
 
 ### LibMark
 [Gate extraction](https://github.com/quantum-ohtu/LibMark2/blob/main/quantmark/result.py#L67)
