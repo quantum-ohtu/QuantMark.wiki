@@ -15,7 +15,7 @@ Possible improvements to the API endpoints will be added later when views.py is 
   - URL links
 - Refactoring
   - Tests
-  - Views.py
+  - Views.py (Done / Petri)
 
 In the Browsable UI the lists are not paged. The number of entries may grow quickly as it is easy to push every experiment automatically. The lists should be paged and some filtering should be available. (Petri)
 
