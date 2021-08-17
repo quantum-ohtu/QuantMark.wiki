@@ -128,3 +128,7 @@ For seeing all the containers, even the stopped ones, add the flag -a.
     ```python
     return redirect('newMolecule')  # using view name defined in urls.py
     ```
+    In the HTML templates you can use the variable _path_prefix_:
+    ```HTML
+    <a href="{{ path_prefix }}/newMolecule/">New molecule</a>
+    ```
