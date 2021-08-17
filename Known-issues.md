@@ -8,7 +8,18 @@ Here we point out various parts of the code that are not necessarily wrong or bu
 [HF](https://github.com/quantum-ohtu/WebMark2/tree/main/qleader/hf)
 These folders include energies of the H2 molecule calculated at various distances and with different basis sets using the numerical methods [FCI](https://en.wikipedia.org/wiki/Full_configuration_interaction) and [HF](https://en.wikipedia.org/wiki/Hartree%E2%80%93Fock_method). (The values can calculated using tequila and the exact details aren't relevant). These values are needed for the leaderboards, graphs and some of the statistics such as "variance from FCI". However when the application extends to handle other molecules this way of storing the energies is not scalable. Furthermore you can't store the energy at every possible distance.
 
-Possible improvements to the API endpoints will be added later when views.py is chopped up - Henri
+---
+
+[Compare detail](https://github.com/quantum-ohtu/WebMark2/blob/main/qleader/views/compare_detail.py#L31). Here we collect data for drawing the "Error vs gate depth" chart. ([Reference](https://github.com/quantum-ohtu/QuantMark/blob/main/QRE_2021_Demo.ipynb) "Error versus circuit depth"). We essentially need the distance at which the total energy of the molecule is the smallest. We have hardcoded this as 0.70 because it is pretty close to the truth while also being a value that is probably included in the results.
+
+The second [FIXME](https://github.com/quantum-ohtu/WebMark2/blob/main/qleader/views/compare_detail.py#L39) tag has to do with the problem above. The point of the "Error vs gate depth" chart is to compare the errors of different results at the same distance (specifically at the "bond distance"). However some results might not include an energy at this bond distance. We have made the compromise to just use the distance where the smallest energy is for each result.
+
+---
+
+[The molecule field](https://github.com/quantum-ohtu/WebMark2/blob/main/qleader/models/result.py#L25) is more or less redundant at the moment. The contents of this field are also just simply an __str__ dump of a molecule object. Other fields like this from [Run](https://github.com/quantum-ohtu/WebMark2/blob/main/qleader/models/run.py) include "variables", "gradients", "angles", "*_calls".
+The fields themselves are not necessarily useless, but the data they contain is not used for anything at the moment. The fields were simply created because initially we wanted to "collect as much data as possible". Due to them not being used anywhere their contents might be in a non-ideal format.
+
+---
 
 - Validation
   - URL links
