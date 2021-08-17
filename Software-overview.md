@@ -32,13 +32,9 @@ This file is not used for the time being. Has to do with Django Rest Framework's
 
 Initialization functions for the data structures. They can't be class functions because they reference each other causing circular referrals.
 
-### views.py
+### views/
 
-Standard Django view functions. Currently:
-
-1. Home view lists the entries in the database
-2. Detail view shows a single entry
-3. result_list is the api endpoint which accepts posts
+Standard Django view functions.
 
 ### models/
 
