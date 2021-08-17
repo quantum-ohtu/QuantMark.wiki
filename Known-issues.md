@@ -1,5 +1,4 @@
 ## Bugs
-- JavaScript warnings in the detail.html (works but the format won't)
 
 ## Improvements
 Here we point out various parts of the code that are not necessarily wrong or bugged, but could perhaps be improved.
