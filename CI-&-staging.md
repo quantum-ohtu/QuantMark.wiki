@@ -20,12 +20,43 @@
 5. Create a file `docker-compose.yml` to `/qleader`. Here is an example [docker-compose.yml](https://github.com/quantum-ohtu/QuantMark/wiki/docker-compose.yml-in-the-HY-server) based on the current file in the staging.
 6. Create a file `qleader.subfolder.conf` to `/nginx/config/nginx/proxy-confs` with the following contents:
 ```nginx
-location /qleader/ {
-	proxy_pass http://qleader-web:8000/;
-        proxy_set_header Host $host;
-	proxy_set_header PathPrefix /qleader;
+location /qleader-static/ {
+  proxy_pass	       http://qleader-static:80/;
 }
 
+location /qleader/ {
+  proxy_pass         http://qleader-web:8000/qleader/;
+  proxy_set_header   Host $host;
+  proxy_set_header   X-Real-IP $remote_addr;
+  proxy_set_header   X-Forwarded-For $proxy_add_x_forwarded_for;
+  proxy_set_header   X-Forwarded-Host $server_name;
+  proxy_set_header   X-Forwarded-Proto $scheme;
+  proxy_set_header   SCRIPT_NAME /qleader;
+}
+```
+7. Create a .env file with all the OAuth2 secrets and other key information:
+```SHELL
+ROOT_DIR=
+DEBUG=True
+
+PRODUCTION=True
+DJANGO_SETTINGS_MODULE=webmark2.settings
+DJANGO_SECRET_KEY="NotDisclosed"
+
+DATABASE_NAME=quantdb
+DATABASE_USER=quantuser
+DATABASE_PASSWORD=NotDisclosed
+DATABASE_HOST=qleader-db
+DATABASE_PORT=5432
+
+GOOGLE_OAUTH2_KEY="NotDisclosed"
+GOOGLE_OAUTH2_SECRET="NotDisclosed"
+
+ORCID_KEY="NotDisclosed"
+ORCID_SECRET="NotDisclosed"
+
+FACEBOOK_KEY="NotDisclosed"
+FACEBOOK_SECRET="NotDisclosed"
 ```
 
 ## If the models change and the staging server returns an error message
@@ -84,11 +115,10 @@ For seeing all the containers, even the stopped ones, add the flag -a.
 
        docker-compose restart
       
-    * See that restarting is useful in the project folder _/qleader_ and in the _/nginx_
+    * Note that restarting is useful in the project folder _/qleader_ and in the _/nginx_
 
 ## Known issues
 
-* The staging server does not serve static files at all. So far this has not been an issue but this might change in the future.
 * The staging server runs in a path `/qleader` so hard-coded links between pages will not work. For example, this is **NOT** going to work:
     ```python
     return redirect('/newMolecule/')  # WILL NOT WORK ON STAGING!
