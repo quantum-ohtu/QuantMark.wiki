@@ -58,7 +58,7 @@ ORCID_SECRET="NotDisclosed"
 FACEBOOK_KEY="NotDisclosed"
 FACEBOOK_SECRET="NotDisclosed"
 ```
-8. Create a folder ./static which holds the Django and REST Framework static files. Lighttpd in container qleader-static will serve these.
+8. Create a folder ./static which holds the Django and REST Framework static files. Lighttpd in container _qleader-static_ will serve these.
 
 ## If the models change and the staging server returns an error message
 
