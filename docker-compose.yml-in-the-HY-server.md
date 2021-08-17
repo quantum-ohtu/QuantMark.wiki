@@ -23,8 +23,8 @@ services:
       gunicorn -b 0.0.0.0:8000 webmark2.wsgi"
     volumes:
       - .:/home/ohtup_user/qleader/code
-    ports:
-      - "8000:8000"
+    expose:
+      - 8000
     depends_on:
       - qleader-db
     container_name: qleader-web
@@ -33,8 +33,8 @@ services:
     image: sebp/lighttpd
     volumes:
       - ./static:/var/www/localhost/htdocs
-    ports:
-      - "8001:80"
+    expose:
+      - 80
     tty: true
     container_name: qleader-static
 
