@@ -35,5 +35,4 @@ We want to save the ansatz in such a format from which it can be compiled back t
 
 ## Project and documentation
 
-- Create "starter pack" document(s?) for the next group to read
 - Update the [server and database diagrams](https://github.com/quantum-ohtu/QuantMark/wiki/Architecture#web-server) and add instructions on how to update them.
