@@ -28,7 +28,7 @@
 
 If the data structure changes in the program, but the database itself is left unchanged, the mismatch will result in an error, and the service will not be able to work. At the moment of writing this, our solution for this has been to delete the old database and build a new one (if the program is in production, there would need to be a way to migrate the data from the old db to the new one -- we don't know how to do this yet).
 
-The simplest way to delete the database on the staging server ("ohtup-staging") is to stop and remove the docker container. See [[Docker cheat sheet]]
+The simplest way to delete the database on the staging server ("ohtup-staging") is to stop and remove the docker container. See the [[Docker cheat sheet]]
 
 ## Known issues
 
