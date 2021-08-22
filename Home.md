@@ -1,11 +1,14 @@
 # Welcome to the QuantMark wiki!
 
 ## Documentation
+
 ### Backlogs
+
 * [Product backlog](https://github.com/orgs/quantum-ohtu/projects/1)
 * [Sprint backlogs + work hour tracking](https://docs.google.com/spreadsheets/d/1kxjGoq7w3s5fIhRg-4XGbBf7a9uDJfMqRs5C1u7mphM/edit?usp=sharing)
 
 ### Structure
+
 * [QuantMark](https://github.com/quantum-ohtu/QuantMark)
   * The mother repository which contains mostly documentation about the project and links to other repositories.
 * [WebMark2](https://github.com/quantum-ohtu/WebMark2)
@@ -17,20 +20,26 @@
 * [[Optimizers]]
 
 ### Practices
+
 * [[DoD]]
 * [[Branching practices]]
 
 ### [[Testing]]
 
-### [CI & staging](https://github.com/quantum-ohtu/QuantMark/wiki/CI-&-staging)
+### Setup and deployment
+
+* [CI & staging](CI-&-staging)
+* [Authentication](Python-social-auth)
 
 ### [[Docker cheat sheet]]
 
 ### The previous group
+
 * [Organization](https://github.com/ohtu2021-kvantti)
 * [Staging](https://ohtup-staging.cs.helsinki.fi/quantmark/)
 * [Wiki](https://github.com/ohtu2021-kvantti/QuantMark/wiki)
 
 ### For the next group
+
 * [[Known issues]]
 * [[Project overview]]
