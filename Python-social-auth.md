@@ -69,13 +69,13 @@ You can use Facebook for development as well, if you change "Enforce HTTPS" to N
     1. Choose Consumer
     2. App Display Name: QuantMark (or WebMark or whatever)
     3. App Contact Email: youremail@helsinki.fi (or whatever)
-3. Add Facebook Login to your app, but don't run the Quickstart
+3. Add Facebook Login to your app by clickin Set up, but don't run the Quickstart
 4. On the left, select Facebook Login > Settings
     1. Valid OAuth Redirect URIs: https://ohtup-staging.cs.helsinki.fi/qleader/complete/facebook/
     2. "Client OAuth Login", "Web OAuth Login", "Enforce HTTPS" and "Use Strict Mode for Redirect URIs" should be Yes by default
     3. "Force Web OAuth Reauthentication", "Embedded Browser OAuth Login", "Login from Devices" and "Login with the JavaScript SDK" should be No by default
 5. On the left, select Settings > Basic to see App ID and App Secret and copy them to your `.env`
 
-## Disclaimer
+## 🔴 Disclaimer
 
 The user interfaces for the ID providers change frequently. This was valid in the summer of 2021.
