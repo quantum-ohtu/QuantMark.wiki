@@ -28,69 +28,7 @@
 
 If the data structure changes in the program, but the database itself is left unchanged, the mismatch will result in an error, and the service will not be able to work. At the moment of writing this, our solution for this has been to delete the old database and build a new one (if the program is in production, there would need to be a way to migrate the data from the old db to the new one -- we don't know how to do this yet).
 
-The simplest way to delete the database on the staging server ("ohtup-staging") is to stop and remove the docker container. One way to do this is by navigating to the project folder (that has the docker-compose.yml -file) and giving the command
-
-```SHELL
-docker-compose down
-```
-
-After this check the ID of the docker container('s) that holds your database:
-
-```SHELL
-docker-container ls -a
-```
-
-And remove the container with the rm command (in this example the ID is 40d93a37 -- usually giving a few first characters is enough):
-
-```SHELL
-docker container rm 40d
-```
-
-After this you can start your project again with the command
-
-```SHELL
-docker-compose up --build
-```
-
-## Useful and needed docker commands
-
-If there is changes that require more than Watchtower's restarting actions, do the following in the given order:
-
-1. Stopping the project (in the project folder with the _docker-compose.yml_ -file):
-
-```SHELL
-docker-compose down
-```
-
-2. Listing running containers (perhaps want to see what's the names of the containers):
-
-```SHELL
-docker container ls
-```
-
-To see all the containers, even the stopped ones, add the flag -a.
-
-3. Removing container (removing your project's old containers might be needed when creating new ones):
-
-```SHELL
-docker container rm qleader-db  # Here is an example so replace the container name "qleader-db" with correct one!
-```
-
-- See that the container is stopped before trying to remove it. For this there are more options like _stop_ and _kill_ (or docker-compose down, if you are in the project folder) depending on the situation.
-
-4. Building project (in the beginning or if there are some bigger changes, for example, changes in the database)
-
-```SHELL
-docker-compose up --build -d
-```
-
-5. Restarting (might be needed if some changes has been made)
-
-```SHELL
-docker-compose restart
-```
-
-- Note that restarting is useful in the project folder _/qleader_ and in the _/nginx_
+The simplest way to delete the database on the staging server ("ohtup-staging") is to stop and remove the docker container. See [[Docker cheat sheet]]
 
 ## Known issues
 
