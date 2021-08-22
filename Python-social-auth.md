@@ -1,6 +1,14 @@
 WebMark doesn't store any passwords for security reasons. Authentication is done by other services using OAuth2 and implemented with [Python Social Auth](https://python-social-auth.readthedocs.io/en/latest/index.html). The required configuration is at the end of `settings.py`. 
 
-To make it work, you need to register WebMark in all authentication providers to be supported. Currently ORCiD, Google and Facebook are supported. The keys and secrets are in the `.env` file on the staging server. However, do not use those for development!! Set up a new registration at least with Google for development and testing locally. Put this key and secret in your local `.env` file. You can share this file with fellow developers, but do not post it on GitHub (you'd look clueless). For development you only need one registered authentication provider.
+To make it work, you need to register WebMark in all authentication providers to be supported. Currently ORCiD, Google and Facebook are supported. The keys and secrets are in the `.env` file on the staging server. However, do not use those for development!! Set up a new registration at least with Google for local development and testing. Put this key and secret in your local `.env` file. For development you only need one registered authentication provider. You can share this file with fellow developers, but do NOT post it on GitHub (you'd make a fool of yourself).
+
+### If you goof
+
+In case you inadvertly publish the credentials, you can reset the secret key in all of the services. Just remember to copy the new secrets to your `.env` and restart your server.
+
+- Google: Click the OAut 2.0 Client ID name on the _Credentials_ page and click RESET SECRET at the top of the page
+- ORCiD: Click on the pencil icon to the right of your app name and click on Reset client secret
+- Facebook: In your app's Settings > Basic click on App Secret _Show_ and then _Reset_
 
 ## Google
 
@@ -26,8 +34,40 @@ Setting up Google OAuth requires several steps. However, it is good for developm
     2. Application type: Web application
     3. Name: QuantMark (or whatever)
     4. Authorized redirect URIs:
-        - http://localhost:8000
-        - http://127.0.0.1:8000
+        - http://localhost:8000/complete/google-oauth2/
+        - http://127.0.0.1:8000/complete/google-oauth2/
+        - (For staging only: https://ohtup-staging.cs.helsinki.fi/qleader/complete/google-oauth2/)
     5. Click Create and copy the Client ID and secret to your `.env`
 
-In case you inadvertly publish the credentials, you can always reset the secret by clicking the OAut 2.0 Client ID name on the _Credentials_ page and clicking RESET SECRET at the top of the page. Just remember to copy the new secret to your `.env` and restart your server.
+## ORCiD
+
+ORCiD IDs are popular with researchers, but ORCiD will only redirect to https URLs. Setting up certificates for your developments server is a pain. Otherwise ORCiD is fairly straightforward to set up:
+
+1. Log in to [ORCiD developer](https://orcid.org/developer-tools)
+2. Create a new app:
+    1. Name of your application: QuantMark (or WebMark or whatever)
+    2. Your website URL: https://ohtup-staging.cs.helsinki.fi/qleader/
+    3. Description or your application: Quantum chemistry experiment register (or whatever)
+    4. Redirect URIs: https://ohtup-staging.cs.helsinki.fi/qleader/complete/orcid/
+    5. The Save button is a graphic on the right about halfway down vertically
+    6. You may need to click on Show details to see the Client ID and Secret. Copy them to your `.env`
+
+## Facebook
+
+You can use Facebook for development as well, if you change "Enforce HTTPS" to No.
+
+1. Log in to [Facebook for Developers](http://developers.facebook.com/)
+2. Switch to My Apps and click on Create App
+    1. Choose Consumer
+    2. App Display Name: QuantMark (or WebMark or whatever)
+    3. App Contact Email: youremail@helsinki.fi (or whatever)
+3. Add Facebook Login to your app, but don't run the Quickstart
+4. On the left, select Facebook Login > Settings
+    1. Valid OAuth Redirect URIs: https://ohtup-staging.cs.helsinki.fi/qleader/complete/facebook/
+    2. "Client OAuth Login", "Web OAuth Login", "Enforce HTTPS" and "Use Strict Mode for Redirect URIs" should be Yes by default
+    3. "Force Web OAuth Reauthentication", "Embedded Browser OAuth Login", "Login from Devices" and "Login with the JavaScript SDK" should be No by default
+5. On the left, select Settings > Basic to see App ID and App Secret and copy them to your `.env`
+
+## Disclaimer
+
+The user interfaces for the ID providers change frequently. This was valid in the summer of 2021.
