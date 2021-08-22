@@ -1,6 +1,6 @@
 # Testing the WebMark2
 
-Test are conducted with Pytest and Pytest-Django. 
+Tests are conducted with [Pytest](https://docs.pytest.org/en/6.2.x/), [Pytest-Django](https://pytest-django.readthedocs.io/en/latest/#) and [Django REST framework](https://www.django-rest-framework.org/api-guide/testing/)
 
 ### Unit tests:
 
@@ -26,12 +26,9 @@ docker-compose run qleader-web coverage (e.g. "xml" / "json" / "html" ... more o
 ```
 
 ## What is tested
-
 Basically every functionality is or should be tested by unit tests.
 
-See that especially the tests that require data handling, the Django REST framework's testing models (e.g. APITransactionTestCase) require client actions such as methods POST and GET to access the databases made in the tests. Therefore, it is good to recognize that some of the functionalities / methods are tested using the client calls (handled in the _views.py_).
-
-For example, when testing the _create_result_ method from the _initializers.py_, instead of calling the _create_result_ straight, the _views.py_'s _result_list_ (responsible for actions when POST method hits ".../api/") is been called which then calls it.
+When testing those methods that are implemented with Django REST framework, instead of calling the methods straight from the unit tests, the methods are tested using requests. For example, to see how some method let's say __home__ in _views/home.py_ works and how it responses, the correct way is to make a request to the path ('') that __home__ method is responsible for. The method requires a request to work. More about [DRF's testing](https://www.django-rest-framework.org/api-guide/testing/).
 
 ## Reasons for testing
 Since the application involves several intertwined objects and analyzing benchmark results on a separate back-end, testing each "nook and cranny" makes it easier to ensure that inputs and outputs are valid, tasks get executed and so on.
