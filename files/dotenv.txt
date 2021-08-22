@@ -1,4 +1,3 @@
-ROOT_DIR=
 DEBUG=True
 
 PRODUCTION=True
