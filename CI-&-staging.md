@@ -19,9 +19,9 @@
 
 1. Ask instructors for permissions to access the staging server.
 2. Login to the staging server according to the instructions you should have been provided with by the instructors. At the moment of writing, this includes running a login script in the root folder.
-3. Create a file `docker-compose.yml` in `/home/ohtup_user/qleader/`. Here is an example [docker-compose.yml](files/docker-compose) based on the current file in the staging.
-4. Create a file `qleader.subfolder.conf` in `/home/ohtup_user/nginx/config/nginx/proxy-confs/` like [this configuration](files/nginx "nginx configuration")
-5. Create a .env file with all the OAuth2 secrets and other key information ([example .env](files/dotenv "Example .env file"))
+3. Create a file `docker-compose.yml` in `/home/ohtup_user/qleader/`. Here is an example [docker-compose.yml](files/docker-compose.txt) based on the current file in the staging.
+4. Create a file `qleader.subfolder.conf` in `/home/ohtup_user/nginx/config/nginx/proxy-confs/` like [this configuration](files/nginx.txt "nginx configuration")
+5. Create a .env file with all the OAuth2 secrets and other key information ([example .env](files/dotenv.txt "Example .env file"))
 6. Create a folder `/home/ohtup_user/qleader/static` which holds the Django and REST Framework static files. Lighttpd in container _qleader-static_ will serve these.
 
 ## If the models change and the staging server returns an error message
