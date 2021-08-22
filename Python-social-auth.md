@@ -8,12 +8,12 @@ Setting up Google OAuth requires several steps. However, it is good for developm
 
 1. Log in [Google Developer Dashboard](https://console.developers.google.com/). You may need to promote your Google ID to a developer ID.
 2. Set up the _OAuth consent screen_ first:
-    1. User-Type: External
-    2. App name: QuantMark
+    1. User-Type: External (you can later publish your app to any user)
+    2. App name: QuantMark (or WebMark or whatever)
     3. User support email: youremail@gmail.com
     4. Application home page: https://ohtup-staging.cs.helsinki.fi/qleader/
     5. Authorized domains: helsinki.fi
-    6. Developer contact information: youremail@helsinki.fi
+    6. Developer contact information: youremail@helsinki.fi (or whatever)
     7. Click Save and continue
     8. Add scopes:
         - ../auth/userinfo.email
@@ -24,7 +24,7 @@ Setting up Google OAuth requires several steps. However, it is good for developm
 3. Set up _Credentials_ next:
     1. Click on Create credentials > OAuth Client ID
     2. Application type: Web application
-    3. Name: QuantMark
+    3. Name: QuantMark (or whatever)
     4. Authorized redirect URIs:
         - http://localhost:8000
         - http://127.0.0.1:8000
