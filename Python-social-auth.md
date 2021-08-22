@@ -10,6 +10,14 @@ In case you inadvertly publish the credentials, you can reset the secret key in 
 - ORCiD: Click on the pencil icon to the right of your app name and click on Reset client secret
 - Facebook: In your app's Settings > Basic click on App Secret _Show_ and then _Reset_
 
+If you pushed your `.env` to GitHub then you can clear the history with:
+
+```SHELL
+git rm --cached .env
+git commit --amend -CHEAD
+git push
+```
+
 ## Google
 
 Setting up Google OAuth requires several steps. However, it is good for development use since you can point it to `localhost` using http (sans TLS). This will guide you through the required fields:
