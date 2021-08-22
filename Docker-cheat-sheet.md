@@ -77,4 +77,4 @@ docker-compose up --build -d
 ```SHELL
 docker-compose restart
 ```
-Can be also done in the _/qleader_ if needed.
+Can also be done in the _/qleader_ if needed.
