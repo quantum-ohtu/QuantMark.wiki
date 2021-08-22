@@ -28,7 +28,7 @@ docker-compose run qleader-web coverage (e.g. "xml" / "json" / "html" ... more o
 ## What is tested
 Basically every functionality is or should be tested by unit tests.
 
-When testing those methods that are implemented with Django REST framework, instead of calling the methods straight from the unit tests, the methods are tested using requests. For example, to see how some method let's say __home__ in _views/home.py_ works and how it responses, the correct way is to make a request to the path ('') that __home__ method is responsible for. The method requires a request to work. More about [DRF's testing](https://www.django-rest-framework.org/api-guide/testing/).
+When testing those methods that are implemented with Django REST framework, instead of calling the methods straight from the unit tests, the methods are tested using requests. For example, to see how some method let's say __home__ in _views/home.py_ works and how it responses, the correct way is to make a request to the path ("") which __home__ method is responsible for. The method requires a request to work. More about [DRF's testing](https://www.django-rest-framework.org/api-guide/testing/).
 
 ## Reasons for testing
 Since the application involves several intertwined objects and analyzing benchmark results on a separate back-end, testing each "nook and cranny" makes it easier to ensure that inputs and outputs are valid, tasks get executed and so on.
