@@ -24,7 +24,7 @@
 
 ### [CI & staging](https://github.com/quantum-ohtu/QuantMark/wiki/CI-&-staging)
 
-### [[Cheat-sheet-for-Docker-&-docker-compose]]
+### [[Cheat sheet for Docker & docker-compose]]
 
 ### The previous group
 * [Organization](https://github.com/ohtu2021-kvantti)
