@@ -50,7 +50,7 @@ ORCiD IDs are popular with researchers, but ORCiD will only redirect to https UR
     3. Description or your application: Quantum chemistry experiment register (or whatever)
     4. Redirect URIs: https://ohtup-staging.cs.helsinki.fi/qleader/complete/orcid/
     5. The Save button is a graphic on the right about halfway down vertically
-    6. You may need to click on Show details to see the Client ID and Secret. Copy them to your `.env`
+3. You may need to click on Show details to see the Client ID and Secret. Copy them to your `.env`
 
 ## Facebook
 
