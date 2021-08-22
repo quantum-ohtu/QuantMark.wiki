@@ -1,4 +1,6 @@
+<!-- markdownlint-disable MD026 -->
 # Welcome to the QuantMark wiki!
+<!-- markdownlint-enable MD026 -->
 
 ## Documentation
 
