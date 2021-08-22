@@ -28,6 +28,6 @@ Setting up Google OAuth requires several steps. However, it is good for developm
     4. Authorized redirect URIs:
         - http://localhost:8000
         - http://127.0.0.1:8000
-    5. Click Create and copy the Client ID and secret to your `.env`.
+    5. Click Create and copy the Client ID and secret to your `.env`
 
 In case you inadvertly publish the credentials, you can always reset the secret by clicking the OAut 2.0 Client ID name on the _Credentials_ page and clicking RESET SECRET at the top of the page. Just remember to copy the new secret to your `.env` and restart your server.
