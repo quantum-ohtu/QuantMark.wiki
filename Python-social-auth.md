@@ -1,4 +1,6 @@
-WebMark doesn't store any passwords for security reasons. Authentication is done by other services using OAuth2 and implemented with [Python Social Auth](https://python-social-auth.readthedocs.io/en/latest/index.html). The required configuration is at the end of `settings.py`. 
+<!-- markdownlint-disable MD041 -->
+WebMark doesn't store any passwords for security reasons. Authentication is done by other services using OAuth2 and implemented with [Python Social Auth](https://python-social-auth.readthedocs.io/en/latest/index.html). The required configuration is at the end of `settings.py`.
+<!-- markdownlint-enable MD041 -->
 
 To make it work, you need to register WebMark in all authentication providers to be supported. Currently ORCiD, Google and Facebook are supported. The keys and secrets are in the `.env` file on the staging server. However, do not use those for development!! Set up a new registration at least with Google for local development and testing. Put this key and secret in your local `.env` file. For development you only need one registered authentication provider. You can share this file with fellow developers, but do NOT post it on GitHub (you'd make a fool of yourself).
 
@@ -27,7 +29,7 @@ Setting up Google OAuth requires several steps. However, it is good for developm
     1. User-Type: External (you can later publish your app to any user)
     2. App name: QuantMark (or WebMark or whatever)
     3. User support email: youremail@gmail.com
-    4. Application home page: https://ohtup-staging.cs.helsinki.fi/qleader/
+    4. Application home page: <https://ohtup-staging.cs.helsinki.fi/qleader/>
     5. Authorized domains: helsinki.fi
     6. Developer contact information: youremail@helsinki.fi (or whatever)
     7. Click Save and continue
@@ -42,9 +44,9 @@ Setting up Google OAuth requires several steps. However, it is good for developm
     2. Application type: Web application
     3. Name: QuantMark (or whatever)
     4. Authorized redirect URIs:
-        - http://localhost:8000/complete/google-oauth2/
-        - http://127.0.0.1:8000/complete/google-oauth2/
-        - (For staging only: https://ohtup-staging.cs.helsinki.fi/qleader/complete/google-oauth2/)
+        - <http://localhost:8000/complete/google-oauth2/>
+        - <http://127.0.0.1:8000/complete/google-oauth2/>
+        - (For staging only: <https://ohtup-staging.cs.helsinki.fi/qleader/complete/google-oauth2/>)
     5. Click Create and copy the Client ID and secret to your `.env`
 
 ## ORCiD
@@ -54,9 +56,9 @@ ORCiD IDs are popular with researchers, but ORCiD will only redirect to https UR
 1. Log in to [ORCiD developer](https://orcid.org/developer-tools)
 2. Create a new app:
     1. Name of your application: QuantMark (or WebMark or whatever)
-    2. Your website URL: https://ohtup-staging.cs.helsinki.fi/qleader/
+    2. Your website URL: <https://ohtup-staging.cs.helsinki.fi/qleader/>
     3. Description or your application: Quantum chemistry experiment register (or whatever)
-    4. Redirect URIs: https://ohtup-staging.cs.helsinki.fi/qleader/complete/orcid/
+    4. Redirect URIs: <https://ohtup-staging.cs.helsinki.fi/qleader/complete/orcid/>
     5. The Save button is a graphic on the right about halfway down vertically
 3. You may need to click on Show details to see the Client ID and Secret. Copy them to your `.env`
 
@@ -71,7 +73,7 @@ You can use Facebook for development as well, if you change "Enforce HTTPS" to N
     3. App Contact Email: youremail@helsinki.fi (or whatever)
 3. Add Facebook Login to your app by clickin Set up, but don't run the Quickstart
 4. On the left, select Facebook Login > Settings
-    1. Valid OAuth Redirect URIs: https://ohtup-staging.cs.helsinki.fi/qleader/complete/facebook/
+    1. Valid OAuth Redirect URIs: <https://ohtup-staging.cs.helsinki.fi/qleader/complete/facebook/>
     2. "Client OAuth Login", "Web OAuth Login", "Enforce HTTPS" and "Use Strict Mode for Redirect URIs" should be Yes by default
     3. "Force Web OAuth Reauthentication", "Embedded Browser OAuth Login", "Login from Devices" and "Login with the JavaScript SDK" should be No by default
 5. On the left, select Settings > Basic to see App ID and App Secret and copy them to your `.env`
