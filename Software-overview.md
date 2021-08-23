@@ -36,7 +36,7 @@ Initialization functions for the data structures. They can't be class functions 
 
 #### context_processors.py
 
-Context processors which supply the info on supported authentication methods and current `path_prefix` to all views. See [[CI & staging]] for info on `path_prefix`.
+Context processors which supply the info on supported authentication methods and current `path_prefix` to all views. See [CI & staging](CI-&-staging) for info on `path_prefix`.
 
 #### fci/ and hf/
 
