@@ -18,36 +18,44 @@ There are three calls the client needs to make:
 
 Most of the files were created by Django Rest Framework. Only the files containing significant changes are described here.
 
-### settings.py
+### WebMark 2
+
+#### settings.py
 
 Django's core settings file. Plenty of interesting settings pertaining to deployment.
 
-### urls.py
+#### urls.py
 
 The URL dispatcher. Very simple, but important file.
 
-### serializers.py
+### QLeader
 
-This file is not used for the time being. Has to do with Django Rest Framework's [serializing](https://www.django-rest-framework.org/api-guide/serializers/), which could prove useful if implemented.
-
-### initializers.py
+#### initializers.py
 
 Initialization functions for the data structures. They can't be class functions because they reference each other causing circular referrals.
 
-### views/
+#### context_processors.py
 
-Standard Django view functions.
+Context processors which supply the info on supported authentication methods and current `path_prefix` to all views. See [[CI & staging]] for info on `path_prefix`.
 
-### models/
+#### fci/ and hf/
+
+Baseline information for comparison. Only \$H_2\$ is supported at the moment. These should be moved into the database in the future.
+
+#### models/
 
 Contains the data structures stored in the database. A single experiment consists of one Result object, which has a one-to-many relationship to Runs. Runs is an abstract class, which is inherited to subclasses per VQE optimizer. The optimizers hold very different data.
 
 Django requires that the models have to be imported to the init file.
 
-### templates/
-
-Django HTML templates. restframework/base.html is the common ancestor for all HTML views.
-
-### tests/
+#### tests/
 
 Simple tests for regression testing. Testing Django routines would require mocking major parts of Django and/or the database.
+
+#### views/
+
+Standard Django view functions.
+
+## templates/
+
+Django HTML templates. restframework/base.html is the common ancestor for all HTML views.
