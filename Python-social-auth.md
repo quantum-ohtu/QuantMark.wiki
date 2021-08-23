@@ -32,13 +32,13 @@ Setting up Google OAuth requires several steps. However, it is good for developm
     4. Application home page: <https://ohtup-staging.cs.helsinki.fi/qleader/>
     5. Authorized domains: helsinki.fi
     6. Developer contact information: youremail@helsinki.fi (or whatever)
-    7. Click Save and continue
+    7. (Next page)
     8. Add scopes:
         - ../auth/userinfo.email
         - ../auth/userinfo.profile
         - openid
-    9. Click Save and continue
-    10. Add your own and you developers team members' Google IDs
+    9. (Next page)
+    10. Add your own and you fellow developers' Google IDs
 3. Set up _Credentials_ next:
     1. Click on Create credentials > OAuth Client ID
     2. Application type: Web application
@@ -66,7 +66,7 @@ ORCiD IDs are popular with researchers, but ORCiD will only redirect to https UR
 
 You can use Facebook for development as well, if you change "Enforce HTTPS" to No.
 
-1. Log in to [Facebook for Developers](http://developers.facebook.com/)
+1. Log in to [Facebook for Developers](http://developers.facebook.com/) You may need to promote your account to a developer ID.
 2. Switch to My Apps and click on Create App
     1. Choose Consumer
     2. App Display Name: QuantMark (or WebMark or whatever)
@@ -80,4 +80,4 @@ You can use Facebook for development as well, if you change "Enforce HTTPS" to N
 
 ## 🔴 Disclaimer
 
-The user interfaces for the ID providers change frequently. This was valid in the summer of 2021.
+The user interfaces for the ID providers change frequently. This was valid as of the summer of 2021.
