@@ -48,26 +48,26 @@ Here are the commands in the right order to be done in the staging, if there are
 
 1. Stopping the project (in the project folder with the _docker-compose.yml_ -file):
 
-    docker-compose down
+        docker-compose down
 
 2. Listing running containers (perhaps want to see what's the names of the containers):
 
-    docker container ls
+        docker container ls
 
-To see all the containers, even the stopped ones, add the flag -a.
+    To see all the containers, even the stopped ones, add the flag -a.
 
 3. Removing container (removing your project's old containers might be needed when creating new ones):
 
-    docker container rm qleader-db  # Here is an example so replace the container name "qleader-db" with correct one!
+        docker container rm qleader-db  # Here is an example so replace the container name "qleader-db" with correct one!
 
 - See that the container is stopped before trying to remove it. For this there are more options like _stop_ and _kill_ (or docker-compose down, if you are in the project folder) depending on the situation.
 
 4. Building project (in the beginning or if there are some bigger changes, for example, changes in the database)
 
-    docker-compose up --build -d
+        docker-compose up --build -d
 
 5. Restarting (in the folder _/nginx_):
 
-    docker-compose restart
+        docker-compose restart
 
-Can also be done in the _/qleader_ if needed.
+    Can also be done in the _/qleader_ if needed.
