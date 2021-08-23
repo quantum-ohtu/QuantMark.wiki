@@ -5,7 +5,7 @@
 1. Developers make changes to the main branch on Github.
 2. The change in the main-branch triggers [a GitHub Action](https://github.com/quantum-ohtu/WebMark2/blob/main/.github/workflows/docker-publish.yml), which results in a Docker image being built and getting pushed to [a DockerHub repository](https://hub.docker.com/r/blakaut/qleader).
 
-(On the current staging server:)
+    (On the current staging server:)
 
 3. A [Watchtower](https://github.com/containrrr/watchtower) container running on the staging server keeps track of new Docker images on DockerHub. It will pull the uploaded images when it detects changes and restarts containers, resulting in the updated images being run with minimal delay. The updating should thus work [automagically](https://en.wiktionary.org/wiki/automagically).
 4. The changes are now visible on the staging server (see that some changes like changes to the database might need more than just restarting. In other words, manual actions on the server. See _Useful and needed docker commands_.)
