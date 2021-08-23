@@ -40,7 +40,9 @@ Context processors which supply the info on supported authentication methods and
 
 #### fci/ and hf/
 
+<!-- markdownlint-disable MD033 -->
 Baseline information for comparisons. Only H<sub>2</sub> is supported at the moment. These should be moved into the database in the future.
+<!-- markdownlint-enable MD033 -->
 
 #### models/
 
