@@ -1,4 +1,6 @@
+<!-- markdownlint-disable MD041 -->
 ## Glossary
+<!-- markdownlint-enable MD041 -->
 
 There are a lot of potentially unfamiliar terminology used in this document so it might be helpful to briefly explain some of them.
 
@@ -13,7 +15,9 @@ There are a lot of potentially unfamiliar terminology used in this document so i
 **PostgreSQL**: [PostgreSQL](https://www.postgresql.org/) is a relational database management system.
 
 ## Environment
+
 The full environment is set up using Docker Compose and consists of two Docker containers:
+
 * **web** contains Django web server (nicknamed WebMark2)
 * **db** contains PostgreSQL database
 

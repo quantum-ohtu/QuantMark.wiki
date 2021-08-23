@@ -1,4 +1,6 @@
+<!-- markdownlint-disable MD041 -->
 ## How the pipeline works
+<!-- markdownlint-enable MD041 -->
 
 1. Developers make changes to the main branch on Github.
 2. The change in the main-branch triggers [a GitHub Action](https://github.com/quantum-ohtu/WebMark2/blob/main/.github/workflows/docker-publish.yml), which results in a Docker image being built and getting pushed to [a DockerHub repository](https://hub.docker.com/r/blakaut/qleader).

@@ -1,4 +1,6 @@
+<!-- markdownlint-disable MD041 -->
 This document should give you an idea of the structure of the repo: What files are more important and what are boilerplate.
+<!-- markdownlint-enable MD041 -->
 
 ## LibMark2
 

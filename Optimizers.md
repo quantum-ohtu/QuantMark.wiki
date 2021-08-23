@@ -33,9 +33,4 @@ The following classes inherit RunGradient (which inherits Run).
 * RunGradientNesterov
   * The Run that uses _Nesterov_ optimizer that is gradient based.
 
-
 More information can be found from [Tequila's repository](https://github.com/aspuru-guzik-group/tequila). Moreover, the implementations are based on tequila's actions. See the [optimizers](https://github.com/aspuru-guzik-group/tequila/blob/master/src/tequila/optimizers) if interested!
-
-
-
-
