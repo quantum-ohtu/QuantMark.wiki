@@ -40,7 +40,7 @@ Context processors which supply the info on supported authentication methods and
 
 #### fci/ and hf/
 
-Baseline information for comparison. Only H<sub>2</sub> is supported at the moment. These should be moved into the database in the future.
+Baseline information for comparisons. Only H<sub>2</sub> is supported at the moment. These should be moved into the database in the future.
 
 #### models/
 
