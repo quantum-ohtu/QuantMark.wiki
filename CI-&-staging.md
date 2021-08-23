@@ -35,7 +35,7 @@ The simplest way to delete the database on the staging server ("ohtup-staging") 
 
 ## Known issues
 
-- The staging server runs in a path `/qleader` so hard-coded links between pages will not work. For example, this is **NOT** going to work:
+The staging server runs in a path `/qleader` so hard-coded links between pages will not work. For example, this is **NOT** going to work:
 
 ```python
 return redirect('/newMolecule/')  # WILL NOT WORK ON STAGING!
@@ -52,3 +52,5 @@ In HTML templates you can use the variable _path_prefix_:
 ```HTML
 <a href="{{ path_prefix }}/newMolecule/">New molecule</a>
 ```
+
+---
