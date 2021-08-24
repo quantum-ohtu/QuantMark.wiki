@@ -23,22 +23,14 @@ The full environment is set up using Docker Compose and consists of two Docker c
 
 On [the staging server](https://ohtup-staging.cs.helsinki.fi/) there is also a third container running Lighttpd to serve static files.
 
-## Web server
+## Web server and database models
 
-The web server has been nicknamed WebMark2. Folder `/webmark2` contains project settings and `/qleader` contains the actual application. WebMark2 uses Django REST framework.
+The web server has been nicknamed WebMark2. Folder `/webmark2/` contains project settings and `/qleader/` contains the actual application.
 
-Here is the uml of the WebMark2:
+WebMark2 uses Django REST framework, which uses a [model system](https://docs.djangoproject.com/en/3.2/topics/db/models/) to construct the database that the application uses (which is PostgreSQL in the case of WebMark2). Custom models of WebMark2 can be found from the folder `/qleader/models/`, with which the application also uses a bunch of default models offered in Django.
+
+Here is the uml graph of the WebMark2, which corresponds to the database schema:
 
 ![WebMark2_uml](https://github.com/quantum-ohtu/QuantMark/blob/main/images/WebMark2_uml.png)
 
 (The instructions on how the image above was generated can be found [here](https://github.com/quantum-ohtu/QuantMark/blob/main/diagrams_scripts/WebMark2_uml.txt))
-
-## Database
-
-The database uses PostgreSQL and the schema is shown in the following diagram. User table has been automatically created by Django and most of the fields are not used. The relevant fields are username and password.
-
-Here is the WebMark2's database diagram.
-
-![WebMark's dbdiagram](https://github.com/quantum-ohtu/QuantMark/blob/main/images/dbdiagram.png)
-
-(The instructions on how the image above was generated can be found [here](https://github.com/quantum-ohtu/QuantMark/blob/main/diagrams_scripts/dbdiagram.txt))
