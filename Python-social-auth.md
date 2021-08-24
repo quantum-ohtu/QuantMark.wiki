@@ -20,6 +20,12 @@ git commit --amend -CHEAD
 git push
 ```
 
+`.env` is in `.gitignore` but in some circumstances Git may insist on tracking it. In that case use:
+
+```SHELL
+    git update-index --assume-unchanged .env
+```
+
 ## Google
 
 Setting up Google OAuth requires several steps. However, it is good for development use since you can point it to `localhost` using http (sans TLS). This will guide you through the required fields:
