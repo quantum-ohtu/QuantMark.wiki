@@ -29,7 +29,7 @@ The web server has been nicknamed WebMark2. Folder `/webmark2/` contains project
 
 WebMark2 uses Django REST framework, which uses a [model system](https://docs.djangoproject.com/en/3.2/topics/db/models/) to construct the database (PostgreSQL) that the application uses. Custom models of WebMark2 can be found from the folder `/qleader/models/`, with which the application also uses a bunch of default models offered in Django.
 
-Here is the uml graph of the WebMark2, which corresponds to the database schema:
+Here is the uml graph of the WebMark2, which corresponds to the database schema (You might need to open the image up in a separate tab to see the small text):
 
 ![WebMark2_uml](https://github.com/quantum-ohtu/QuantMark/blob/main/images/WebMark2_uml.png)
 
