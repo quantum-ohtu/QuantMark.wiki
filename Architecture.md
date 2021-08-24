@@ -27,7 +27,7 @@ On [the staging server](https://ohtup-staging.cs.helsinki.fi/) there is also a t
 
 The web server has been nicknamed WebMark2. Folder `/webmark2/` contains project settings and `/qleader/` contains the actual application.
 
-WebMark2 uses Django REST framework, which uses a [model system](https://docs.djangoproject.com/en/3.2/topics/db/models/) to construct the database that the application uses (which is PostgreSQL in the case of WebMark2). Custom models of WebMark2 can be found from the folder `/qleader/models/`, with which the application also uses a bunch of default models offered in Django.
+WebMark2 uses Django REST framework, which uses a [model system](https://docs.djangoproject.com/en/3.2/topics/db/models/) to construct the database (PostgreSQL) that the application uses. Custom models of WebMark2 can be found from the folder `/qleader/models/`, with which the application also uses a bunch of default models offered in Django.
 
 Here is the uml graph of the WebMark2, which corresponds to the database schema:
 
