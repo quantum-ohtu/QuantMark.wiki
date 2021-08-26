@@ -30,7 +30,7 @@ The fields themselves are not necessarily useless, but the data they contain is 
 - Refactoring
   - Tests
   - Views.py (Done / Petri)
-- CI testing happens to times (combine if possible)
+- CI testing happens two times (combine if possible)
 
 In the Browsable UI the lists are not paged. The number of entries may grow quickly as it is easy to push every experiment automatically. The lists should be paged and some filtering should be available. (Petri)
 
