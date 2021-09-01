@@ -34,3 +34,17 @@ Here is the uml graph of the WebMark2, which corresponds to the database schema 
 ![WebMark2_uml](https://github.com/quantum-ohtu/QuantMark/blob/main/images/WebMark2_uml.png)
 
 (The instructions on how the image above was generated can be found [here](https://github.com/quantum-ohtu/QuantMark/blob/main/diagrams_scripts/WebMark2_uml.MD))
+
+If you need to access a running server's database, you should first enter the terminal inside the Docker container. Here is an example command, where the database's container is named "qleader-db":
+
+```
+sudo docker exec -it qleader-db /bin/bash
+```
+
+When you are in the container, here is the example command to enter PostgreSQL, when the database user's name is "quantuser" and the database's name is "quantdb":
+
+```
+psql -U quantuser quantdb
+```
+
+In PostgreSQL you can get "help" with the command ```\?``` and for example list all the database tables with ```\d```. You can see for example the content of a table "auth_user" with ```TABLE auth_user```. With ```\x``` you can toggle on and off the "extended display" -mode, which allows for easier reading of some large tables (and makes it significantly harder for others).
