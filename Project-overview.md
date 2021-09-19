@@ -1,14 +1,5 @@
 <!-- markdownlint-disable MD041 -->
 ## Project overview
-<!-- markdownlint-enable MD041 -->
-
-The purpose of this document is to describe the purpose of the implemented software, a brief motivation behind it and provide links to a few useful documents.
-
-In progress - Henri
-
-### General overview of the software
-
-### Why?
 
 ### Useful links
 
